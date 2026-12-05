@@ -1,0 +1,283 @@
+app,tier,user,rule,finding_id,monthly_savings,realizable_from,note
+flumox-docs,admin,alex.field@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,alex.iris@example.com,LIC002,LIC002-001,19.00,2027-02-28,
+flumox-docs,admin,ari.sage@example.com,LIC001,LIC001-001,19.00,2027-02-28,
+flumox-docs,admin,ari.thorn@example.com,LIC001,LIC001-002,19.00,2027-02-28,
+flumox-docs,admin,bea.dune@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,bo.dune@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,cal.thorn@example.com,LIC001,LIC001-003,19.00,2027-02-28,
+flumox-docs,admin,dana.iris@example.com,LIC002,LIC002-002,19.00,2027-02-28,
+flumox-docs,admin,dana.quarry@example.com,LIC001,LIC001-004,19.00,2027-02-28,
+flumox-docs,admin,eli.larch@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,eli.oak@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,ian.birch@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,jo.cliff@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,jo.oak@example.com,LIC001,LIC001-005,19.00,2027-02-28,
+flumox-docs,admin,kai.brook@example.com,LIC002,LIC002-003,19.00,2027-02-28,
+flumox-docs,admin,kai.ridge@example.com,LIC001,LIC001-006,19.00,2027-02-28,
+flumox-docs,admin,lee.grove@example.com,LIC002,LIC002-004,19.00,2027-02-28,
+flumox-docs,admin,max.moss@example.com,LIC001,LIC001-007,19.00,2027-02-28,
+flumox-docs,admin,oz.ridge@example.com,LIC002,LIC002-005,19.00,2027-02-28,
+flumox-docs,admin,pat.cedar@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,pat.dale@example.com,LIC001,LIC001-008,19.00,2027-02-28,
+flumox-docs,admin,pat.juniper@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,quinn.juniper@example.com,LIC001,LIC001-009,19.00,2027-02-28,
+flumox-docs,admin,quinn.vale@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,rae.iris@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,sam.juniper@example.com,LIC001,LIC001-010,19.00,2027-02-28,
+flumox-docs,admin,tess.fern@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,uma.quarry@example.com,LIC002,LIC002-006,19.00,2027-02-28,
+flumox-docs,admin,uma.ridge@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,uma.sage@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,val.kestrel@example.com,LIC002,LIC002-007,19.00,2027-02-28,
+flumox-docs,admin,wes.marsh@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,wes.willow@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,xan.glen@example.com,LIC006,LIC006-001,19.00,2027-02-28,keep snorvik-notes
+flumox-docs,admin,zed.brook@example.com,LIC001,LIC001-011,19.00,2027-02-28,
+flumox-docs,admin,zed.pine@example.com,LIC002,LIC002-008,19.00,2027-02-28,
+flumox-docs,reader,ari.north@example.com,LIC001,LIC001-012,4.00,2027-02-28,
+flumox-docs,reader,bo.grove@example.com,LIC002,LIC002-009,4.00,2027-02-28,
+flumox-docs,reader,bo.sage@example.com,LIC002,LIC002-010,4.00,2027-02-28,
+flumox-docs,reader,contractor.09@example.com,LIC009,LIC009-001,4.00,2027-02-28,
+flumox-docs,reader,cy.cedar@example.com,LIC002,LIC002-011,4.00,2027-02-28,
+flumox-docs,reader,dana.field@example.com,LIC002,LIC002-012,4.00,2027-02-28,
+flumox-docs,reader,dana.marsh@example.com,LIC001,LIC001-013,4.00,2027-02-28,
+flumox-docs,reader,dana.willow@example.com,LIC001,LIC001-014,4.00,2027-02-28,
+flumox-docs,reader,eli.brook@example.com,LIC002,LIC002-013,4.00,2027-02-28,
+flumox-docs,reader,intern.2025@example.com,LIC009,LIC009-002,4.00,2027-02-28,
+flumox-docs,reader,kai.cliff@example.com,LIC002,LIC002-014,4.00,2027-02-28,
+flumox-docs,reader,lee.field@example.com,LIC002,LIC002-015,4.00,2027-02-28,
+flumox-docs,reader,max.pine@example.com,LIC001,LIC001-015,4.00,2027-02-28,
+flumox-docs,reader,nia.dune@example.com,LIC002,LIC002-016,4.00,2027-02-28,
+flumox-docs,reader,oz.cliff@example.com,LIC001,LIC001-016,4.00,2027-02-28,
+flumox-docs,reader,quinn.iris@example.com,LIC002,LIC002-017,4.00,2027-02-28,
+flumox-docs,reader,temp.events@example.com,LIC009,LIC009-003,4.00,2027-02-28,
+flumox-docs,reader,yara.glen@example.com,LIC002,LIC002-018,4.00,2027-02-28,
+flumox-docs,reader,zed.grove@example.com,LIC002,LIC002-019,4.00,2027-02-28,
+flumox-docs,reader,zed.sage@example.com,LIC002,LIC002-020,4.00,2027-02-28,
+glunko-people,employee,alex.heath@example.com,LIC002,LIC002-021,2.55,2027-08-31,
+glunko-people,employee,alex.iris@example.com,LIC002,LIC002-022,2.55,2027-08-31,
+glunko-people,employee,ari.north@example.com,LIC001,LIC001-017,2.55,2027-08-31,
+glunko-people,employee,ari.sage@example.com,LIC001,LIC001-018,2.55,2027-08-31,
+glunko-people,employee,ari.thorn@example.com,LIC001,LIC001-019,2.55,2027-08-31,
+glunko-people,employee,bea.dune@example.com,LIC002,LIC002-023,2.55,2027-08-31,
+glunko-people,employee,cal.thorn@example.com,LIC001,LIC001-020,2.55,2027-08-31,
+glunko-people,employee,cal.vale@example.com,LIC002,LIC002-024,2.55,2027-08-31,
+glunko-people,employee,dana.marsh@example.com,LIC001,LIC001-021,2.55,2027-08-31,
+glunko-people,employee,dana.north@example.com,LIC002,LIC002-025,2.55,2027-08-31,
+glunko-people,employee,dana.quarry@example.com,LIC001,LIC001-022,2.55,2027-08-31,
+glunko-people,employee,dana.willow@example.com,LIC001,LIC001-023,2.55,2027-08-31,
+glunko-people,employee,jo.iris@example.com,LIC002,LIC002-026,2.55,2027-08-31,
+glunko-people,employee,jo.oak@example.com,LIC001,LIC001-024,2.55,2027-08-31,
+glunko-people,employee,kai.ridge@example.com,LIC001,LIC001-025,2.55,2027-08-31,
+glunko-people,employee,lee.field@example.com,LIC002,LIC002-027,2.55,2027-08-31,
+glunko-people,employee,max.moss@example.com,LIC001,LIC001-026,2.55,2027-08-31,
+glunko-people,employee,max.pine@example.com,LIC001,LIC001-027,2.55,2027-08-31,
+glunko-people,employee,oz.cliff@example.com,LIC001,LIC001-028,2.55,2027-08-31,
+glunko-people,employee,pat.cedar@example.com,LIC002,LIC002-028,2.55,2027-08-31,
+glunko-people,employee,pat.dale@example.com,LIC001,LIC001-029,2.55,2027-08-31,
+glunko-people,employee,quinn.juniper@example.com,LIC001,LIC001-030,2.55,2027-08-31,
+glunko-people,employee,quinn.thorn@example.com,LIC002,LIC002-029,2.55,2027-08-31,
+glunko-people,employee,sam.juniper@example.com,LIC001,LIC001-031,2.55,2027-08-31,
+glunko-people,employee,tess.fern@example.com,LIC002,LIC002-030,2.55,2027-08-31,
+glunko-people,employee,wes.oak@example.com,LIC002,LIC002-031,2.55,2027-08-31,
+glunko-people,employee,zed.brook@example.com,LIC001,LIC001-032,2.55,2027-08-31,
+glunko-people,hr-admin,wes.ash@example.com,LIC002,LIC002-032,18.90,2027-08-31,
+kazzoo-crm,manager,ari.thorn@example.com,LIC001,LIC001-033,55.80,2027-03-15,
+kazzoo-crm,seller,dana.quarry@example.com,LIC001,LIC001-034,29.75,2027-03-15,
+kazzoo-crm,seller,dana.willow@example.com,LIC001,LIC001-035,29.75,2027-03-15,
+kazzoo-crm,seller,kai.ridge@example.com,LIC001,LIC001-036,29.75,2027-03-15,
+kazzoo-crm,seller,oz.cliff@example.com,LIC001,LIC001-037,29.75,2027-03-15,
+kazzoo-crm,seller,quinn.juniper@example.com,LIC001,LIC001-038,29.75,2027-03-15,
+kazzoo-crm,seller,zed.brook@example.com,LIC001,LIC001-039,29.75,2027-03-15,
+mibblet-meet,host,dana.willow@example.com,LIC001,LIC001-040,10.00,2027-04-30,
+mibblet-meet,host,hana.reed@example.com,LIC002,LIC002-033,10.00,2027-04-30,
+mibblet-meet,host,max.cliff@example.com,LIC002,LIC002-034,10.00,2027-04-30,
+mibblet-meet,host,tess.thorn@example.com,LIC002,LIC002-035,10.00,2027-04-30,
+mibblet-meet,host,uma.elm@example.com,LIC002,LIC002-036,10.00,2027-04-30,
+mibblet-meet,host,xan.oak@example.com,LIC002,LIC002-037,10.00,2027-04-30,
+mibblet-meet,host,zed.brook@example.com,LIC001,LIC001-041,10.00,2027-04-30,
+plimbo-tasks,member,alex.dale@example.com,LIC002,LIC002-038,7.65,2027-01-31,
+plimbo-tasks,member,alex.field@example.com,LIC006,LIC006-003,7.65,2027-01-31,keep wexabble-boards
+plimbo-tasks,member,alex.glen@example.com,LIC006,LIC006-003,7.65,2027-01-31,keep wexabble-boards
+plimbo-tasks,member,ari.grove@example.com,LIC006,LIC006-003,7.65,2027-01-31,keep wexabble-boards
+plimbo-tasks,member,cal.ash@example.com,LIC006,LIC006-003,7.65,2027-01-31,keep wexabble-boards
+plimbo-tasks,member,max.field@example.com,LIC006,LIC006-003,7.65,2027-01-31,keep wexabble-boards
+plimbo-tasks,member,max.pine@example.com,LIC001,LIC001-042,7.65,2027-01-31,
+plimbo-tasks,member,nia.fern@example.com,LIC006,LIC006-003,7.65,2027-01-31,keep wexabble-boards
+plimbo-tasks,member,sam.dale@example.com,LIC006,LIC006-003,7.65,2027-01-31,keep wexabble-boards
+plimbo-tasks,member,sam.juniper@example.com,LIC001,LIC001-043,7.65,2027-01-31,
+plimbo-tasks,member,sam.oak@example.com,LIC006,LIC006-003,7.65,2027-01-31,keep wexabble-boards
+plimbo-tasks,member,temp.events@example.com,LIC009,LIC009-004,7.65,2027-01-31,
+plimbo-tasks,member,wes.marsh@example.com,LIC002,LIC002-039,7.65,2027-01-31,
+plimbo-tasks,member,wes.yew@example.com,LIC006,LIC006-003,7.65,2027-01-31,keep wexabble-boards
+plimbo-tasks,member,zed.birch@example.com,LIC002,LIC002-040,7.65,2027-01-31,
+plimbo-tasks,member,zed.fern@example.com,LIC006,LIC006-003,7.65,2027-01-31,keep wexabble-boards
+plimbo-tasks,planner,alex.cliff@example.com,LIC006,LIC006-003,16.00,2027-01-31,keep wexabble-boards
+plimbo-tasks,planner,alex.heath@example.com,LIC002,LIC002-041,0.00,2026-12-01,offsets over-assignment
+plimbo-tasks,planner,alex.iris@example.com,LIC002,LIC002-042,16.00,2027-01-31,
+plimbo-tasks,planner,alex.sage@example.com,LIC006,LIC006-003,16.00,2027-01-31,keep wexabble-boards
+plimbo-tasks,planner,ari.field@example.com,LIC006,LIC006-003,16.00,2027-01-31,keep wexabble-boards
+plimbo-tasks,planner,ari.sage@example.com,LIC001,LIC001-044,0.00,2026-12-01,offsets over-assignment
+plimbo-tasks,planner,cal.thorn@example.com,LIC001,LIC001-045,0.00,2026-12-01,offsets over-assignment
+plimbo-tasks,planner,cy.juniper@example.com,LIC006,LIC006-003,16.00,2027-01-31,keep wexabble-boards
+plimbo-tasks,planner,fay.oak@example.com,LIC006,LIC006-003,16.00,2027-01-31,keep wexabble-boards
+plimbo-tasks,planner,jo.dune@example.com,LIC006,LIC006-003,16.00,2027-01-31,keep wexabble-boards
+plimbo-tasks,planner,jo.oak@example.com,LIC001,LIC001-046,0.00,2026-12-01,offsets over-assignment
+plimbo-tasks,planner,kai.glen@example.com,LIC006,LIC006-003,16.00,2027-01-31,keep wexabble-boards
+plimbo-tasks,planner,lee.oak@example.com,LIC006,LIC006-003,16.00,2027-01-31,keep wexabble-boards
+plimbo-tasks,planner,tess.thorn@example.com,LIC002,LIC002-043,16.00,2027-01-31,
+plimbo-tasks,planner,uma.kestrel@example.com,LIC006,LIC006-003,16.00,2027-01-31,keep wexabble-boards
+plimbo-tasks,planner,wes.thorn@example.com,LIC002,LIC002-044,16.00,2027-01-31,
+plimbo-tasks,planner,xan.elm@example.com,LIC006,LIC006-003,16.00,2027-01-31,keep wexabble-boards
+quindle-talk,standard,alex.pine@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,alex.reed@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,ari.grove@example.com,LIC002,LIC002-045,8.25,2026-12-01,
+quindle-talk,standard,bea.pine@example.com,LIC002,LIC002-046,8.25,2026-12-01,
+quindle-talk,standard,bo.sage@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,bo.thorn@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,cal.thorn@example.com,LIC001,LIC001-047,8.25,2026-12-01,
+quindle-talk,standard,cy.ash@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,dana.iris@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,dana.quarry@example.com,LIC001,LIC001-048,8.25,2026-12-01,
+quindle-talk,standard,hana.cliff@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,hana.reed@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,ian.field@example.com,LIC002,LIC002-047,8.25,2026-12-01,
+quindle-talk,standard,ian.larch@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,jo.birch@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,jo.glen@example.com,LIC002,LIC002-048,8.25,2026-12-01,
+quindle-talk,standard,kai.marsh@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,lee.dale@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,nia.dune@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,nia.moss@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,nia.vale@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,oz.cliff@example.com,LIC001,LIC001-049,8.25,2026-12-01,
+quindle-talk,standard,pat.glen@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,rae.vale@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,sam.heath@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,tess.fern@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,uma.ash@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,uma.cliff@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,uma.field@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,uma.marsh@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,xan.grove@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,zed.brook@example.com,LIC001,LIC001-050,8.25,2026-12-01,
+quindle-talk,standard,zed.cliff@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+quindle-talk,standard,zed.dune@example.com,LIC006,LIC006-004,8.25,2026-12-01,keep zorblax-chat
+snorvik-notes,team,alex.glen@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,ari.moss@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,bea.reed@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,cal.ash@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,cal.quarry@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,cal.thorn@example.com,LIC001,LIC001-051,6.38,2027-06-30,
+snorvik-notes,team,cy.quarry@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,gus.birch@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,kai.yew@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,lee.sage@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,max.cedar@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,oz.yew@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,rae.willow@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,sam.dale@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,sam.oak@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,uma.vale@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,val.marsh@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,val.sage@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,yara.birch@example.com,LIC006,LIC006-001,6.38,2027-06-30,keep flumox-docs
+snorvik-notes,team,yara.glen@example.com,LIC002,LIC002-049,6.38,2027-06-30,
+trundlo-draw,designer,ari.field@example.com,LIC002,LIC002-050,20.40,2027-09-30,
+trundlo-draw,designer,eli.reed@example.com,LIC002,LIC002-051,20.40,2027-09-30,
+trundlo-draw,designer,jo.glen@example.com,LIC002,LIC002-052,20.40,2027-09-30,
+trundlo-draw,designer,tess.thorn@example.com,LIC002,LIC002-053,20.40,2027-09-30,
+vorpix-video,host,ari.birch@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,dana.quarry@example.com,LIC001,LIC001-052,13.06,2026-12-01,
+vorpix-video,host,fay.field@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,gus.grove@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,kai.larch@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,lee.moss@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,nia.sage@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,quinn.juniper@example.com,LIC001,LIC001-053,13.06,2026-12-01,
+vorpix-video,host,rae.vale@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,uma.quarry@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,val.marsh@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,xan.ash@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,xan.grove@example.com,LIC002,LIC002-054,13.06,2026-12-01,
+vorpix-video,host,yara.cliff@example.com,LIC006,LIC006-002,13.06,2026-12-01,keep mibblet-meet
+vorpix-video,host,yara.sage@example.com,LIC002,LIC002-055,13.06,2026-12-01,
+vorpix-video,host,zed.pine@example.com,LIC002,LIC002-056,13.06,2026-12-01,
+wexabble-boards,board,ari.elm@example.com,LIC002,LIC002-057,4.95,2026-12-01,
+wexabble-boards,board,jo.oak@example.com,LIC001,LIC001-054,4.95,2026-12-01,
+wexabble-boards,board,max.dune@example.com,LIC002,LIC002-058,4.95,2026-12-01,
+wexabble-boards,board,sam.juniper@example.com,LIC001,LIC001-055,4.95,2026-12-01,
+yabbit-expenses,approver,max.dune@example.com,LIC002,LIC002-059,14.50,2026-12-01,
+yabbit-expenses,approver,max.reed@example.com,LIC002,LIC002-060,14.50,2026-12-01,
+yabbit-expenses,approver,sam.juniper@example.com,LIC001,LIC001-056,14.50,2026-12-01,
+yabbit-expenses,approver,uma.willow@example.com,LIC002,LIC002-061,14.50,2026-12-01,
+yabbit-expenses,submitter,ari.sage@example.com,LIC001,LIC001-057,4.25,2026-12-01,
+yabbit-expenses,submitter,ari.thorn@example.com,LIC001,LIC001-058,4.25,2026-12-01,
+yabbit-expenses,submitter,cal.cedar@example.com,LIC002,LIC002-062,4.25,2026-12-01,
+yabbit-expenses,submitter,dana.marsh@example.com,LIC001,LIC001-059,4.25,2026-12-01,
+yabbit-expenses,submitter,dana.willow@example.com,LIC001,LIC001-060,4.25,2026-12-01,
+yabbit-expenses,submitter,eli.dune@example.com,LIC002,LIC002-063,4.25,2026-12-01,
+yabbit-expenses,submitter,kai.ridge@example.com,LIC001,LIC001-061,4.25,2026-12-01,
+yabbit-expenses,submitter,quinn.juniper@example.com,LIC001,LIC001-062,4.25,2026-12-01,
+yabbit-expenses,submitter,xan.fern@example.com,LIC002,LIC002-064,4.25,2026-12-01,
+yabbit-expenses,submitter,zed.brook@example.com,LIC001,LIC001-063,4.25,2026-12-01,
+zorblax-chat,basic,alex.sage@example.com,LIC002,LIC002-065,5.70,2027-01-15,
+zorblax-chat,basic,alex.yew@example.com,LIC002,LIC002-066,5.70,2027-01-15,
+zorblax-chat,basic,bea.dune@example.com,LIC002,LIC002-067,5.70,2027-01-15,
+zorblax-chat,basic,cal.thorn@example.com,LIC001,LIC001-064,5.70,2027-01-15,
+zorblax-chat,basic,contractor.09@example.com,LIC009,LIC009-005,5.70,2027-01-15,
+zorblax-chat,basic,cy.brook@example.com,LIC002,LIC002-068,5.70,2027-01-15,
+zorblax-chat,basic,cy.quarry@example.com,LIC002,LIC002-069,5.70,2027-01-15,
+zorblax-chat,basic,dana.marsh@example.com,LIC001,LIC001-065,5.70,2027-01-15,
+zorblax-chat,basic,dana.quarry@example.com,LIC001,LIC001-066,5.70,2027-01-15,
+zorblax-chat,basic,dana.willow@example.com,LIC001,LIC001-067,5.70,2027-01-15,
+zorblax-chat,basic,intern.2025@example.com,LIC009,LIC009-006,5.70,2027-01-15,
+zorblax-chat,basic,kai.yew@example.com,LIC002,LIC002-070,5.70,2027-01-15,
+zorblax-chat,basic,oz.cliff@example.com,LIC001,LIC001-068,5.70,2027-01-15,
+zorblax-chat,basic,pat.kestrel@example.com,LIC002,LIC002-071,5.70,2027-01-15,
+zorblax-chat,basic,quinn.juniper@example.com,LIC001,LIC001-069,5.70,2027-01-15,
+zorblax-chat,basic,svc-build@example.com,LIC009,LIC009-007,5.70,2027-01-15,
+zorblax-chat,basic,svc-reports@example.com,LIC009,LIC009-008,5.70,2027-01-15,
+zorblax-chat,basic,temp.events@example.com,LIC009,LIC009-009,5.70,2027-01-15,
+zorblax-chat,basic,tess.ridge@example.com,LIC002,LIC002-072,5.70,2027-01-15,
+zorblax-chat,basic,tess.thorn@example.com,LIC002,LIC002-073,5.70,2027-01-15,
+zorblax-chat,basic,wes.oak@example.com,LIC002,LIC002-074,5.70,2027-01-15,
+zorblax-chat,basic,xan.cedar@example.com,LIC002,LIC002-075,5.70,2027-01-15,
+zorblax-chat,basic,zed.brook@example.com,LIC001,LIC001-070,5.70,2027-01-15,
+zorblax-chat,pro,ari.birch@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,ari.north@example.com,LIC001,LIC001-071,11.50,2027-01-15,
+zorblax-chat,pro,ari.oak@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,ari.sage@example.com,LIC001,LIC001-072,11.50,2027-01-15,
+zorblax-chat,pro,ari.thorn@example.com,LIC001,LIC001-073,11.50,2027-01-15,
+zorblax-chat,pro,bea.thorn@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,cal.glen@example.com,LIC002,LIC002-076,11.50,2027-01-15,
+zorblax-chat,pro,cy.grove@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,gus.field@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,gus.grove@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,ian.heath@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,ian.kestrel@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,jo.iris@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,jo.oak@example.com,LIC001,LIC001-074,11.50,2027-01-15,
+zorblax-chat,pro,kai.cliff@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,kai.glen@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,kai.ridge@example.com,LIC001,LIC001-075,11.50,2027-01-15,
+zorblax-chat,pro,lee.ridge@example.com,LIC002,LIC002-077,11.50,2027-01-15,
+zorblax-chat,pro,max.moss@example.com,LIC001,LIC001-076,11.50,2027-01-15,
+zorblax-chat,pro,max.pine@example.com,LIC001,LIC001-077,11.50,2027-01-15,
+zorblax-chat,pro,nia.dale@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,oz.moss@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,oz.sage@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,pat.dale@example.com,LIC001,LIC001-078,11.50,2027-01-15,
+zorblax-chat,pro,rae.cedar@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,sam.juniper@example.com,LIC001,LIC001-079,11.50,2027-01-15,
+zorblax-chat,pro,tess.pine@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,uma.elm@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,uma.moss@example.com,LIC002,LIC002-078,11.50,2027-01-15,
+zorblax-chat,pro,uma.quarry@example.com,LIC006,LIC006-004,11.50,2027-01-15,keep quindle-talk
+zorblax-chat,pro,wes.willow@example.com,LIC002,LIC002-079,11.50,2027-01-15,
+zorblax-chat,pro,xan.dune@example.com,LIC002,LIC002-080,11.50,2027-01-15,
+zorblax-chat,pro,xan.pine@example.com,LIC002,LIC002-081,11.50,2027-01-15,
+zorblax-chat,pro,zed.birch@example.com,LIC002,LIC002-082,11.50,2027-01-15,
+zorblax-chat,pro,zed.reed@example.com,LIC002,LIC002-083,11.50,2027-01-15,
+zorblax-chat,pro,zed.sage@example.com,LIC002,LIC002-084,11.50,2027-01-15,

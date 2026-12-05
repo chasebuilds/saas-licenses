@@ -1,0 +1,13 @@
+app,name,vendor,billing,renewal_date,notice_days,notice_deadline,days_to_deadline,auto_renew,annual_value,status
+zorblax-chat,Zorblax Chat,Zorblax Labs (fictional),annual,2027-01-15,60,2026-11-16,-15,true,27513.60,notice passed
+quindle-talk,Quindle Talk,Quindle Labs (fictional),monthly,2027-01-01,30,2026-12-02,1,true,6930.00,act now
+kazzoo-crm,Kazzoo CRM,Kazzoo Labs (fictional),annual,2027-03-15,90,2026-12-15,14,true,34902.60,act now
+plimbo-tasks,Plimbo Tasks,Plimbo Labs (fictional),annual,2027-01-31,30,2027-01-01,31,true,13889.40,upcoming
+vorpix-video,Vorpix Video,Vorpix Labs (fictional),monthly,2027-01-01,0,2027-01-01,31,true,4231.44,upcoming
+wexabble-boards,Wexabble Boards,Wexabble Labs (fictional),monthly,2027-01-01,0,2027-01-01,31,false,3088.80,upcoming
+flumox-docs,Flumox Docs,Flumox Labs (fictional),annual,2027-02-28,45,2027-01-14,44,true,40140.00,upcoming
+mibblet-meet,Mibblet Meet,Mibblet Labs (fictional),annual,2027-04-30,30,2027-03-31,120,true,7320.00,upcoming
+yabbit-expenses,Yabbit Expenses,Yabbit Labs (fictional),annual,2027-05-31,30,2027-05-01,151,true,8184.00,upcoming
+snorvik-notes,Snorvik Notes,Snorvik Labs (fictional),annual,2027-06-30,30,2027-05-31,181,false,3751.44,upcoming
+glunko-people,Glunko People,Glunko Labs (fictional),annual,2027-08-31,60,2027-07-02,213,false,10279.80,upcoming
+trundlo-draw,Trundlo Draw,Trundlo Labs (fictional),annual,2027-09-30,60,2027-08-01,243,true,6854.40,upcoming

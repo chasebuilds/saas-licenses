@@ -1,0 +1,323 @@
+saas-licenses report: Example Co (fictional)
+As of 2026-12-01. Policy: inactive after 90 days, seat buffer 10%, annual true-down: no.
+
+Summary
+  Monthly spend (contracts)           $13,923.79
+  Seats purchased / assigned       1,379 / 1,281
+  Seats in use                             1,109
+  Findings                                   282
+  Savings per month                    $4,407.05
+  Savings per year                    $52,884.60
+  Realizable before term end           $1,323.34
+  Over-assignment exposure / mo           $64.00
+
+By rule
+  LIC001  Seat assigned to terminated user         79       $802.45/mo
+  LIC002  Inactive seat                            84       $760.41/mo
+  LIC003  Purchased seats not assigned              5       $334.44/mo
+  LIC004  More seats assigned than purchased        1         $0.00/mo
+  LIC005  Tier higher than feature use needs       94     $1,222.10/mo
+  LIC006  Duplicate tools in one category           4     $1,239.50/mo
+  LIC007  Renewal inside notice period              1         $0.00/mo
+  LIC008  Auto-renewal coming up                    5         $0.00/mo
+  LIC009  Account with no HR record                 9        $48.15/mo
+
+Renewals (next 365 days)
+  2027-01-15  Zorblax Chat       notice by 2026-11-16 (notice passed, -15d)   auto-renew   $27,513.60/yr
+  2027-01-01  Quindle Talk       notice by 2026-12-02 (act now, +1d)          auto-renew    $6,930.00/yr
+  2027-03-15  Kazzoo CRM         notice by 2026-12-15 (act now, +14d)         auto-renew   $34,902.60/yr
+  2027-01-31  Plimbo Tasks       notice by 2027-01-01 (upcoming, +31d)        auto-renew   $13,889.40/yr
+  2027-01-01  Vorpix Video       notice by 2027-01-01 (upcoming, +31d)        auto-renew    $4,231.44/yr
+  2027-01-01  Wexabble Boards    notice by 2027-01-01 (upcoming, +31d)        manual        $3,088.80/yr
+  2027-02-28  Flumox Docs        notice by 2027-01-14 (upcoming, +44d)        auto-renew   $40,140.00/yr
+  2027-04-30  Mibblet Meet       notice by 2027-03-31 (upcoming, +120d)       auto-renew    $7,320.00/yr
+  2027-05-31  Yabbit Expenses    notice by 2027-05-01 (upcoming, +151d)       auto-renew    $8,184.00/yr
+  2027-06-30  Snorvik Notes      notice by 2027-05-31 (upcoming, +181d)       manual        $3,751.44/yr
+  2027-08-31  Glunko People      notice by 2027-07-02 (upcoming, +213d)       manual       $10,279.80/yr
+  2027-09-30  Trundlo Draw       notice by 2027-08-01 (upcoming, +243d)       auto-renew    $6,854.40/yr
+
+Findings
+  LIC001-001  high   flumox-docs/admin ari.sage@example.com  $19.00/mo  terminated 2026-05-14 (201 days ago); cost since: $228.00/yr x 201/365 = $125.56
+  LIC001-002  high   flumox-docs/admin ari.thorn@example.com  $19.00/mo  terminated 2026-03-29 (247 days ago); cost since: $228.00/yr x 247/365 = $154.29
+  LIC001-003  high   flumox-docs/admin cal.thorn@example.com  $19.00/mo  terminated 2026-04-20 (225 days ago); cost since: $228.00/yr x 225/365 = $140.55
+  LIC001-004  high   flumox-docs/admin dana.quarry@example.com  $19.00/mo  terminated 2026-05-29 (186 days ago); cost since: $228.00/yr x 186/365 = $116.19
+  LIC001-005  high   flumox-docs/admin jo.oak@example.com  $19.00/mo  terminated 2026-10-23 (39 days ago); cost since: $228.00/yr x 39/365 = $24.36
+  LIC001-006  high   flumox-docs/admin kai.ridge@example.com  $19.00/mo  terminated 2026-05-11 (204 days ago); cost since: $228.00/yr x 204/365 = $127.43
+  LIC001-007  high   flumox-docs/admin max.moss@example.com  $19.00/mo  terminated 2026-02-20 (284 days ago); cost since: $228.00/yr x 284/365 = $177.40
+  LIC001-008  high   flumox-docs/admin pat.dale@example.com  $19.00/mo  terminated 2026-07-14 (140 days ago); cost since: $228.00/yr x 140/365 = $87.45
+  LIC001-009  high   flumox-docs/admin quinn.juniper@example.com  $19.00/mo  terminated 2026-08-08 (115 days ago); cost since: $228.00/yr x 115/365 = $71.84
+  LIC001-010  high   flumox-docs/admin sam.juniper@example.com  $19.00/mo  terminated 2026-02-20 (284 days ago); cost since: $228.00/yr x 284/365 = $177.40
+  LIC001-011  high   flumox-docs/admin zed.brook@example.com  $19.00/mo  terminated 2026-01-09 (326 days ago); cost since: $228.00/yr x 326/365 = $203.64
+  LIC001-012  high   flumox-docs/reader ari.north@example.com  $4.00/mo  terminated 2026-02-19 (285 days ago); cost since: $48.00/yr x 285/365 = $37.48
+  LIC001-013  high   flumox-docs/reader dana.marsh@example.com  $4.00/mo  terminated 2026-11-26 (5 days ago); cost since: $48.00/yr x 5/365 = $0.66
+  LIC001-014  high   flumox-docs/reader dana.willow@example.com  $4.00/mo  terminated 2026-04-13 (232 days ago); cost since: $48.00/yr x 232/365 = $30.51
+  LIC001-015  high   flumox-docs/reader max.pine@example.com  $4.00/mo  terminated 2026-09-06 (86 days ago); cost since: $48.00/yr x 86/365 = $11.31
+  LIC001-016  high   flumox-docs/reader oz.cliff@example.com  $4.00/mo  terminated 2026-10-19 (43 days ago); cost since: $48.00/yr x 43/365 = $5.65
+  LIC001-017  high   glunko-people/employee ari.north@example.com  $2.55/mo  terminated 2026-02-19 (285 days ago); cost since: $30.60/yr x 285/365 = $23.89
+  LIC001-018  high   glunko-people/employee ari.sage@example.com  $2.55/mo  terminated 2026-05-14 (201 days ago); cost since: $30.60/yr x 201/365 = $16.85
+  LIC001-019  high   glunko-people/employee ari.thorn@example.com  $2.55/mo  terminated 2026-03-29 (247 days ago); cost since: $30.60/yr x 247/365 = $20.71
+  LIC001-020  high   glunko-people/employee cal.thorn@example.com  $2.55/mo  terminated 2026-04-20 (225 days ago); cost since: $30.60/yr x 225/365 = $18.86
+  LIC001-021  high   glunko-people/employee dana.marsh@example.com  $2.55/mo  terminated 2026-11-26 (5 days ago); cost since: $30.60/yr x 5/365 = $0.42
+  LIC001-022  high   glunko-people/employee dana.quarry@example.com  $2.55/mo  terminated 2026-05-29 (186 days ago); cost since: $30.60/yr x 186/365 = $15.59
+  LIC001-023  high   glunko-people/employee dana.willow@example.com  $2.55/mo  terminated 2026-04-13 (232 days ago); cost since: $30.60/yr x 232/365 = $19.45
+  LIC001-024  high   glunko-people/employee jo.oak@example.com  $2.55/mo  terminated 2026-10-23 (39 days ago); cost since: $30.60/yr x 39/365 = $3.27
+  LIC001-025  high   glunko-people/employee kai.ridge@example.com  $2.55/mo  terminated 2026-05-11 (204 days ago); cost since: $30.60/yr x 204/365 = $17.10
+  LIC001-026  high   glunko-people/employee max.moss@example.com  $2.55/mo  terminated 2026-02-20 (284 days ago); cost since: $30.60/yr x 284/365 = $23.81
+  LIC001-027  high   glunko-people/employee max.pine@example.com  $2.55/mo  terminated 2026-09-06 (86 days ago); cost since: $30.60/yr x 86/365 = $7.21
+  LIC001-028  high   glunko-people/employee oz.cliff@example.com  $2.55/mo  terminated 2026-10-19 (43 days ago); cost since: $30.60/yr x 43/365 = $3.60
+  LIC001-029  high   glunko-people/employee pat.dale@example.com  $2.55/mo  terminated 2026-07-14 (140 days ago); cost since: $30.60/yr x 140/365 = $11.74
+  LIC001-030  high   glunko-people/employee quinn.juniper@example.com  $2.55/mo  terminated 2026-08-08 (115 days ago); cost since: $30.60/yr x 115/365 = $9.64
+  LIC001-031  high   glunko-people/employee sam.juniper@example.com  $2.55/mo  terminated 2026-02-20 (284 days ago); cost since: $30.60/yr x 284/365 = $23.81
+  LIC001-032  high   glunko-people/employee zed.brook@example.com  $2.55/mo  terminated 2026-01-09 (326 days ago); cost since: $30.60/yr x 326/365 = $27.33
+  LIC001-033  high   kazzoo-crm/manager ari.thorn@example.com  $55.80/mo  terminated 2026-03-29 (247 days ago); cost since: $669.60/yr x 247/365 = $453.13
+  LIC001-034  high   kazzoo-crm/seller dana.quarry@example.com  $29.75/mo  terminated 2026-05-29 (186 days ago); cost since: $357.00/yr x 186/365 = $181.92
+  LIC001-035  high   kazzoo-crm/seller dana.willow@example.com  $29.75/mo  terminated 2026-04-13 (232 days ago); cost since: $357.00/yr x 232/365 = $226.92
+  LIC001-036  high   kazzoo-crm/seller kai.ridge@example.com  $29.75/mo  terminated 2026-05-11 (204 days ago); cost since: $357.00/yr x 204/365 = $199.53
+  LIC001-037  high   kazzoo-crm/seller oz.cliff@example.com  $29.75/mo  terminated 2026-10-19 (43 days ago); cost since: $357.00/yr x 43/365 = $42.06
+  LIC001-038  high   kazzoo-crm/seller quinn.juniper@example.com  $29.75/mo  terminated 2026-08-08 (115 days ago); cost since: $357.00/yr x 115/365 = $112.48
+  LIC001-039  high   kazzoo-crm/seller zed.brook@example.com  $29.75/mo  terminated 2026-01-09 (326 days ago); cost since: $357.00/yr x 326/365 = $318.85
+  LIC001-040  high   mibblet-meet/host dana.willow@example.com  $10.00/mo  terminated 2026-04-13 (232 days ago); cost since: $120.00/yr x 232/365 = $76.27
+  LIC001-041  high   mibblet-meet/host zed.brook@example.com  $10.00/mo  terminated 2026-01-09 (326 days ago); cost since: $120.00/yr x 326/365 = $107.18
+  LIC001-042  high   plimbo-tasks/member max.pine@example.com  $7.65/mo  terminated 2026-09-06 (86 days ago); cost since: $91.80/yr x 86/365 = $21.63
+  LIC001-043  high   plimbo-tasks/member sam.juniper@example.com  $7.65/mo  terminated 2026-02-20 (284 days ago); cost since: $91.80/yr x 284/365 = $71.43
+  LIC001-044  high   plimbo-tasks/planner ari.sage@example.com  -  terminated 2026-05-14 (201 days ago); cost since: $192.00/yr x 201/365 = $105.73
+  LIC001-045  high   plimbo-tasks/planner cal.thorn@example.com  -  terminated 2026-04-20 (225 days ago); cost since: $192.00/yr x 225/365 = $118.36
+  LIC001-046  high   plimbo-tasks/planner jo.oak@example.com  -  terminated 2026-10-23 (39 days ago); cost since: $192.00/yr x 39/365 = $20.52
+  LIC001-047  high   quindle-talk/standard cal.thorn@example.com  $8.25/mo  terminated 2026-04-20 (225 days ago); cost since: $99.00/yr x 225/365 = $61.03
+  LIC001-048  high   quindle-talk/standard dana.quarry@example.com  $8.25/mo  terminated 2026-05-29 (186 days ago); cost since: $99.00/yr x 186/365 = $50.45
+  LIC001-049  high   quindle-talk/standard oz.cliff@example.com  $8.25/mo  terminated 2026-10-19 (43 days ago); cost since: $99.00/yr x 43/365 = $11.66
+  LIC001-050  high   quindle-talk/standard zed.brook@example.com  $8.25/mo  terminated 2026-01-09 (326 days ago); cost since: $99.00/yr x 326/365 = $88.42
+  LIC001-051  high   snorvik-notes/team cal.thorn@example.com  $6.38/mo  terminated 2026-04-20 (225 days ago); cost since: $76.56/yr x 225/365 = $47.19
+  LIC001-052  high   vorpix-video/host dana.quarry@example.com  $13.06/mo  terminated 2026-05-29 (186 days ago); cost since: $156.72/yr x 186/365 = $79.86
+  LIC001-053  high   vorpix-video/host quinn.juniper@example.com  $13.06/mo  terminated 2026-08-08 (115 days ago); cost since: $156.72/yr x 115/365 = $49.38
+  LIC001-054  high   wexabble-boards/board jo.oak@example.com  $4.95/mo  terminated 2026-10-23 (39 days ago); cost since: $59.40/yr x 39/365 = $6.35
+  LIC001-055  high   wexabble-boards/board sam.juniper@example.com  $4.95/mo  terminated 2026-02-20 (284 days ago); cost since: $59.40/yr x 284/365 = $46.22
+  LIC001-056  high   yabbit-expenses/approver sam.juniper@example.com  $14.50/mo  terminated 2026-02-20 (284 days ago); cost since: $174.00/yr x 284/365 = $135.39
+  LIC001-057  high   yabbit-expenses/submitter ari.sage@example.com  $4.25/mo  terminated 2026-05-14 (201 days ago); cost since: $51.00/yr x 201/365 = $28.08
+  LIC001-058  high   yabbit-expenses/submitter ari.thorn@example.com  $4.25/mo  terminated 2026-03-29 (247 days ago); cost since: $51.00/yr x 247/365 = $34.51
+  LIC001-059  high   yabbit-expenses/submitter dana.marsh@example.com  $4.25/mo  terminated 2026-11-26 (5 days ago); cost since: $51.00/yr x 5/365 = $0.70
+  LIC001-060  high   yabbit-expenses/submitter dana.willow@example.com  $4.25/mo  terminated 2026-04-13 (232 days ago); cost since: $51.00/yr x 232/365 = $32.42
+  LIC001-061  high   yabbit-expenses/submitter kai.ridge@example.com  $4.25/mo  terminated 2026-05-11 (204 days ago); cost since: $51.00/yr x 204/365 = $28.50
+  LIC001-062  high   yabbit-expenses/submitter quinn.juniper@example.com  $4.25/mo  terminated 2026-08-08 (115 days ago); cost since: $51.00/yr x 115/365 = $16.07
+  LIC001-063  high   yabbit-expenses/submitter zed.brook@example.com  $4.25/mo  terminated 2026-01-09 (326 days ago); cost since: $51.00/yr x 326/365 = $45.55
+  LIC001-064  high   zorblax-chat/basic cal.thorn@example.com  $5.70/mo  terminated 2026-04-20 (225 days ago); cost since: $68.40/yr x 225/365 = $42.16
+  LIC001-065  high   zorblax-chat/basic dana.marsh@example.com  $5.70/mo  terminated 2026-11-26 (5 days ago); cost since: $68.40/yr x 5/365 = $0.94
+  LIC001-066  high   zorblax-chat/basic dana.quarry@example.com  $5.70/mo  terminated 2026-05-29 (186 days ago); cost since: $68.40/yr x 186/365 = $34.86
+  LIC001-067  high   zorblax-chat/basic dana.willow@example.com  $5.70/mo  terminated 2026-04-13 (232 days ago); cost since: $68.40/yr x 232/365 = $43.48
+  LIC001-068  high   zorblax-chat/basic oz.cliff@example.com  $5.70/mo  terminated 2026-10-19 (43 days ago); cost since: $68.40/yr x 43/365 = $8.06
+  LIC001-069  high   zorblax-chat/basic quinn.juniper@example.com  $5.70/mo  terminated 2026-08-08 (115 days ago); cost since: $68.40/yr x 115/365 = $21.55
+  LIC001-070  high   zorblax-chat/basic zed.brook@example.com  $5.70/mo  terminated 2026-01-09 (326 days ago); cost since: $68.40/yr x 326/365 = $61.09
+  LIC001-071  high   zorblax-chat/pro ari.north@example.com  $11.50/mo  terminated 2026-02-19 (285 days ago); cost since: $138.00/yr x 285/365 = $107.75
+  LIC001-072  high   zorblax-chat/pro ari.sage@example.com  $11.50/mo  terminated 2026-05-14 (201 days ago); cost since: $138.00/yr x 201/365 = $75.99
+  LIC001-073  high   zorblax-chat/pro ari.thorn@example.com  $11.50/mo  terminated 2026-03-29 (247 days ago); cost since: $138.00/yr x 247/365 = $93.39
+  LIC001-074  high   zorblax-chat/pro jo.oak@example.com  $11.50/mo  terminated 2026-10-23 (39 days ago); cost since: $138.00/yr x 39/365 = $14.75
+  LIC001-075  high   zorblax-chat/pro kai.ridge@example.com  $11.50/mo  terminated 2026-05-11 (204 days ago); cost since: $138.00/yr x 204/365 = $77.13
+  LIC001-076  high   zorblax-chat/pro max.moss@example.com  $11.50/mo  terminated 2026-02-20 (284 days ago); cost since: $138.00/yr x 284/365 = $107.38
+  LIC001-077  high   zorblax-chat/pro max.pine@example.com  $11.50/mo  terminated 2026-09-06 (86 days ago); cost since: $138.00/yr x 86/365 = $32.52
+  LIC001-078  high   zorblax-chat/pro pat.dale@example.com  $11.50/mo  terminated 2026-07-14 (140 days ago); cost since: $138.00/yr x 140/365 = $52.93
+  LIC001-079  high   zorblax-chat/pro sam.juniper@example.com  $11.50/mo  terminated 2026-02-20 (284 days ago); cost since: $138.00/yr x 284/365 = $107.38
+  LIC002-001  medium flumox-docs/admin alex.iris@example.com  $19.00/mo  no activity since assigned 2025-09-23 (434 days)
+  LIC002-002  medium flumox-docs/admin dana.iris@example.com  $19.00/mo  last active 2026-09-01 (91 days ago)
+  LIC002-003  medium flumox-docs/admin kai.brook@example.com  $19.00/mo  no activity since assigned 2025-12-29 (337 days)
+  LIC002-004  medium flumox-docs/admin lee.grove@example.com  $19.00/mo  no activity since assigned 2025-09-25 (432 days)
+  LIC002-005  medium flumox-docs/admin oz.ridge@example.com  $19.00/mo  last active 2026-06-13 (171 days ago)
+  LIC002-006  medium flumox-docs/admin uma.quarry@example.com  $19.00/mo  last active 2026-05-18 (197 days ago)
+  LIC002-007  medium flumox-docs/admin val.kestrel@example.com  $19.00/mo  last active 2026-06-28 (156 days ago)
+  LIC002-008  medium flumox-docs/admin zed.pine@example.com  $19.00/mo  no activity since assigned 2025-06-17 (532 days)
+  LIC002-009  medium flumox-docs/reader bo.grove@example.com  $4.00/mo  last active 2026-03-31 (245 days ago)
+  LIC002-010  medium flumox-docs/reader bo.sage@example.com  $4.00/mo  no activity since assigned 2025-08-28 (460 days)
+  LIC002-011  medium flumox-docs/reader cy.cedar@example.com  $4.00/mo  last active 2026-07-30 (124 days ago)
+  LIC002-012  medium flumox-docs/reader dana.field@example.com  $4.00/mo  last active 2026-08-22 (101 days ago)
+  LIC002-013  medium flumox-docs/reader eli.brook@example.com  $4.00/mo  last active 2026-05-19 (196 days ago)
+  LIC002-014  medium flumox-docs/reader kai.cliff@example.com  $4.00/mo  last active 2026-08-12 (111 days ago)
+  LIC002-015  medium flumox-docs/reader lee.field@example.com  $4.00/mo  last active 2026-05-10 (205 days ago)
+  LIC002-016  medium flumox-docs/reader nia.dune@example.com  $4.00/mo  no activity since assigned 2025-08-27 (461 days)
+  LIC002-017  medium flumox-docs/reader quinn.iris@example.com  $4.00/mo  no activity since assigned 2025-07-05 (514 days)
+  LIC002-018  medium flumox-docs/reader yara.glen@example.com  $4.00/mo  last active 2026-06-19 (165 days ago)
+  LIC002-019  medium flumox-docs/reader zed.grove@example.com  $4.00/mo  last active 2026-06-02 (182 days ago)
+  LIC002-020  medium flumox-docs/reader zed.sage@example.com  $4.00/mo  last active 2026-05-08 (207 days ago)
+  LIC002-021  medium glunko-people/employee alex.heath@example.com  $2.55/mo  last active 2026-06-24 (160 days ago)
+  LIC002-022  medium glunko-people/employee alex.iris@example.com  $2.55/mo  no activity since assigned 2026-04-12 (233 days)
+  LIC002-023  medium glunko-people/employee bea.dune@example.com  $2.55/mo  no activity since assigned 2026-04-18 (227 days)
+  LIC002-024  medium glunko-people/employee cal.vale@example.com  $2.55/mo  last active 2026-07-14 (140 days ago)
+  LIC002-025  medium glunko-people/employee dana.north@example.com  $2.55/mo  last active 2026-09-02 (90 days ago)
+  LIC002-026  medium glunko-people/employee jo.iris@example.com  $2.55/mo  no activity since assigned 2026-01-19 (316 days)
+  LIC002-027  medium glunko-people/employee lee.field@example.com  $2.55/mo  last active 2026-04-30 (215 days ago)
+  LIC002-028  medium glunko-people/employee pat.cedar@example.com  $2.55/mo  last active 2026-05-27 (188 days ago)
+  LIC002-029  medium glunko-people/employee quinn.thorn@example.com  $2.55/mo  no activity since assigned 2026-06-26 (158 days)
+  LIC002-030  medium glunko-people/employee tess.fern@example.com  $2.55/mo  last active 2026-05-22 (193 days ago)
+  LIC002-031  medium glunko-people/employee wes.oak@example.com  $2.55/mo  no activity since assigned 2025-08-01 (487 days)
+  LIC002-032  medium glunko-people/hr-admin wes.ash@example.com  $18.90/mo  last active 2026-05-10 (205 days ago)
+  LIC002-033  medium mibblet-meet/host hana.reed@example.com  $10.00/mo  last active 2026-08-05 (118 days ago)
+  LIC002-034  medium mibblet-meet/host max.cliff@example.com  $10.00/mo  no activity since assigned 2025-12-05 (361 days)
+  LIC002-035  medium mibblet-meet/host tess.thorn@example.com  $10.00/mo  last active 2026-06-29 (155 days ago)
+  LIC002-036  medium mibblet-meet/host uma.elm@example.com  $10.00/mo  no activity since assigned 2025-11-19 (377 days)
+  LIC002-037  medium mibblet-meet/host xan.oak@example.com  $10.00/mo  no activity since assigned 2026-08-01 (122 days)
+  LIC002-038  medium plimbo-tasks/member alex.dale@example.com  $7.65/mo  last active 2026-03-31 (245 days ago)
+  LIC002-039  medium plimbo-tasks/member wes.marsh@example.com  $7.65/mo  no activity since assigned 2025-02-05 (664 days)
+  LIC002-040  medium plimbo-tasks/member zed.birch@example.com  $7.65/mo  last active 2026-07-14 (140 days ago)
+  LIC002-041  medium plimbo-tasks/planner alex.heath@example.com  -  last active 2026-03-12 (264 days ago)
+  LIC002-042  medium plimbo-tasks/planner alex.iris@example.com  $16.00/mo  no activity since assigned 2025-06-25 (524 days)
+  LIC002-043  medium plimbo-tasks/planner tess.thorn@example.com  $16.00/mo  no activity since assigned 2026-05-10 (205 days)
+  LIC002-044  medium plimbo-tasks/planner wes.thorn@example.com  $16.00/mo  last active 2026-07-09 (145 days ago)
+  LIC002-045  medium quindle-talk/standard ari.grove@example.com  $8.25/mo  last active 2026-08-23 (100 days ago)
+  LIC002-046  medium quindle-talk/standard bea.pine@example.com  $8.25/mo  last active 2026-08-24 (99 days ago)
+  LIC002-047  medium quindle-talk/standard ian.field@example.com  $8.25/mo  last active 2026-02-13 (291 days ago)
+  LIC002-048  medium quindle-talk/standard jo.glen@example.com  $8.25/mo  last active 2026-07-02 (152 days ago)
+  LIC002-049  medium snorvik-notes/team yara.glen@example.com  $6.38/mo  no activity since assigned 2026-02-20 (284 days)
+  LIC002-050  medium trundlo-draw/designer ari.field@example.com  $20.40/mo  last active 2026-08-20 (103 days ago)
+  LIC002-051  medium trundlo-draw/designer eli.reed@example.com  $20.40/mo  no activity since assigned 2025-08-24 (464 days)
+  LIC002-052  medium trundlo-draw/designer jo.glen@example.com  $20.40/mo  no activity since assigned 2025-05-13 (567 days)
+  LIC002-053  medium trundlo-draw/designer tess.thorn@example.com  $20.40/mo  last active 2026-05-07 (208 days ago)
+  LIC002-054  medium vorpix-video/host xan.grove@example.com  $13.06/mo  last active 2026-07-09 (145 days ago)
+  LIC002-055  medium vorpix-video/host yara.sage@example.com  $13.06/mo  no activity since assigned 2025-08-03 (485 days)
+  LIC002-056  medium vorpix-video/host zed.pine@example.com  $13.06/mo  no activity since assigned 2025-03-28 (613 days)
+  LIC002-057  medium wexabble-boards/board ari.elm@example.com  $4.95/mo  last active 2026-06-18 (166 days ago)
+  LIC002-058  medium wexabble-boards/board max.dune@example.com  $4.95/mo  last active 2026-02-07 (297 days ago)
+  LIC002-059  medium yabbit-expenses/approver max.dune@example.com  $14.50/mo  last active 2026-07-28 (126 days ago)
+  LIC002-060  medium yabbit-expenses/approver max.reed@example.com  $14.50/mo  last active 2026-08-29 (94 days ago)
+  LIC002-061  medium yabbit-expenses/approver uma.willow@example.com  $14.50/mo  no activity since assigned 2025-06-29 (520 days)
+  LIC002-062  medium yabbit-expenses/submitter cal.cedar@example.com  $4.25/mo  last active 2026-06-05 (179 days ago)
+  LIC002-063  medium yabbit-expenses/submitter eli.dune@example.com  $4.25/mo  last active 2026-03-18 (258 days ago)
+  LIC002-064  medium yabbit-expenses/submitter xan.fern@example.com  $4.25/mo  last active 2026-04-08 (237 days ago)
+  LIC002-065  medium zorblax-chat/basic alex.sage@example.com  $5.70/mo  no activity since assigned 2025-09-29 (428 days)
+  LIC002-066  medium zorblax-chat/basic alex.yew@example.com  $5.70/mo  last active 2026-04-12 (233 days ago)
+  LIC002-067  medium zorblax-chat/basic bea.dune@example.com  $5.70/mo  last active 2026-07-03 (151 days ago)
+  LIC002-068  medium zorblax-chat/basic cy.brook@example.com  $5.70/mo  no activity since assigned 2025-05-18 (562 days)
+  LIC002-069  medium zorblax-chat/basic cy.quarry@example.com  $5.70/mo  last active 2026-05-28 (187 days ago)
+  LIC002-070  medium zorblax-chat/basic kai.yew@example.com  $5.70/mo  last active 2026-05-09 (206 days ago)
+  LIC002-071  medium zorblax-chat/basic pat.kestrel@example.com  $5.70/mo  last active 2026-06-27 (157 days ago)
+  LIC002-072  medium zorblax-chat/basic tess.ridge@example.com  $5.70/mo  last active 2026-06-05 (179 days ago)
+  LIC002-073  medium zorblax-chat/basic tess.thorn@example.com  $5.70/mo  last active 2026-06-29 (155 days ago)
+  LIC002-074  medium zorblax-chat/basic wes.oak@example.com  $5.70/mo  no activity since assigned 2026-07-05 (149 days)
+  LIC002-075  medium zorblax-chat/basic xan.cedar@example.com  $5.70/mo  last active 2026-02-16 (288 days ago)
+  LIC002-076  medium zorblax-chat/pro cal.glen@example.com  $11.50/mo  no activity since assigned 2025-03-17 (624 days)
+  LIC002-077  medium zorblax-chat/pro lee.ridge@example.com  $11.50/mo  last active 2026-04-24 (221 days ago)
+  LIC002-078  medium zorblax-chat/pro uma.moss@example.com  $11.50/mo  last active 2026-03-24 (252 days ago)
+  LIC002-079  medium zorblax-chat/pro wes.willow@example.com  $11.50/mo  last active 2026-06-25 (159 days ago)
+  LIC002-080  medium zorblax-chat/pro xan.dune@example.com  $11.50/mo  last active 2026-05-06 (209 days ago)
+  LIC002-081  medium zorblax-chat/pro xan.pine@example.com  $11.50/mo  no activity since assigned 2026-01-31 (304 days)
+  LIC002-082  medium zorblax-chat/pro zed.birch@example.com  $11.50/mo  last active 2026-07-11 (143 days ago)
+  LIC002-083  medium zorblax-chat/pro zed.reed@example.com  $11.50/mo  last active 2026-07-13 (141 days ago)
+  LIC002-084  medium zorblax-chat/pro zed.sage@example.com  $11.50/mo  no activity since assigned 2026-04-19 (226 days)
+  LIC003-001  medium kazzoo-crm/manager  $279.00/mo  8 unassigned, keeping 3 as a 10% buffer
+  LIC003-002  medium plimbo-tasks/member  $15.30/mo  8 unassigned, keeping 6 as a 10% buffer
+  LIC003-003  medium quindle-talk/standard  $8.25/mo  8 unassigned, keeping 7 as a 10% buffer
+  LIC003-004  medium snorvik-notes/team  $19.14/mo  8 unassigned, keeping 5 as a 10% buffer
+  LIC003-005  medium yabbit-expenses/submitter  $12.75/mo  12 unassigned, keeping 9 as a 10% buffer
+  LIC004-001  high   plimbo-tasks/planner  exposure $64.00/mo  4 seat(s) over; 4 offset by reclaim findings
+  LIC005-001  low    flumox-docs/admin alex.fern@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-002  low    flumox-docs/admin alex.pine@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-003  low    flumox-docs/admin ari.dale@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-004  low    flumox-docs/admin bea.brook@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-005  low    flumox-docs/admin cal.larch@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-006  low    flumox-docs/admin dana.north@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-007  low    flumox-docs/admin eli.elm@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-008  low    flumox-docs/admin eli.quarry@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-009  low    flumox-docs/admin eli.reed@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-010  low    flumox-docs/admin fay.north@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-011  low    flumox-docs/admin fay.oak@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-012  low    flumox-docs/admin ian.cliff@example.com  $15.00/mo  admin -> reader; features used: none counted
+  LIC005-013  low    flumox-docs/admin ian.dune@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-014  low    flumox-docs/admin ian.field@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-015  low    flumox-docs/admin jo.cedar@example.com  $15.00/mo  admin -> reader; features used: none counted
+  LIC005-016  low    flumox-docs/admin lee.moss@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-017  low    flumox-docs/admin max.cliff@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-018  low    flumox-docs/admin nia.kestrel@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-019  low    flumox-docs/admin nia.marsh@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-020  low    flumox-docs/admin pat.glen@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-021  low    flumox-docs/admin quinn.thorn@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-022  low    flumox-docs/admin rae.marsh@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-023  low    flumox-docs/admin rae.ridge@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-024  low    flumox-docs/admin rae.vale@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-025  low    flumox-docs/admin uma.cliff@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-026  low    flumox-docs/admin uma.elm@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-027  low    flumox-docs/admin uma.willow@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-028  low    flumox-docs/admin wes.fern@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-029  low    flumox-docs/admin wes.yew@example.com  $15.00/mo  admin -> reader; features used: none counted
+  LIC005-030  low    flumox-docs/admin xan.cedar@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-031  low    flumox-docs/admin xan.dune@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-032  low    flumox-docs/admin xan.kestrel@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-033  low    flumox-docs/admin yara.field@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-034  low    flumox-docs/admin zed.birch@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-035  low    flumox-docs/admin zed.dune@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-036  low    flumox-docs/admin zed.larch@example.com  $15.00/mo  admin -> reader; features used: comment
+  LIC005-037  low    glunko-people/hr-admin bea.field@example.com  $16.35/mo  hr-admin -> employee; features used: requests
+  LIC005-038  low    glunko-people/hr-admin bea.thorn@example.com  $16.35/mo  hr-admin -> employee; features used: requests
+  LIC005-039  low    glunko-people/hr-admin cal.glen@example.com  $16.35/mo  hr-admin -> employee; features used: requests
+  LIC005-040  low    glunko-people/hr-admin kai.elm@example.com  $16.35/mo  hr-admin -> employee; features used: requests
+  LIC005-041  low    glunko-people/hr-admin zed.moss@example.com  $16.35/mo  hr-admin -> employee; features used: requests
+  LIC005-042  low    kazzoo-crm/manager cal.cedar@example.com  $26.05/mo  manager -> seller; features used: contacts, deals
+  LIC005-043  low    kazzoo-crm/manager cy.grove@example.com  $26.05/mo  manager -> seller; features used: contacts, deals
+  LIC005-044  low    kazzoo-crm/manager ian.field@example.com  $26.05/mo  manager -> seller; features used: contacts, deals
+  LIC005-045  low    kazzoo-crm/manager ian.larch@example.com  $26.05/mo  manager -> seller; features used: contacts, deals
+  LIC005-046  low    kazzoo-crm/manager lee.iris@example.com  $26.05/mo  manager -> seller; features used: contacts, deals
+  LIC005-047  low    kazzoo-crm/manager sam.heath@example.com  $26.05/mo  manager -> seller; features used: contacts, deals
+  LIC005-048  low    kazzoo-crm/manager xan.ash@example.com  $26.05/mo  manager -> seller; features used: contacts
+  LIC005-049  low    plimbo-tasks/planner ari.brook@example.com  $8.35/mo  planner -> member; features used: tasks
+  LIC005-050  low    plimbo-tasks/planner ari.vale@example.com  $8.35/mo  planner -> member; features used: tasks
+  LIC005-051  low    plimbo-tasks/planner eli.brook@example.com  $8.35/mo  planner -> member; features used: tasks
+  LIC005-052  low    plimbo-tasks/planner eli.oak@example.com  $8.35/mo  planner -> member; features used: tasks
+  LIC005-053  low    plimbo-tasks/planner eli.quarry@example.com  $8.35/mo  planner -> member; features used: tasks
+  LIC005-054  low    plimbo-tasks/planner gus.birch@example.com  $8.35/mo  planner -> member; features used: tasks
+  LIC005-055  low    plimbo-tasks/planner jo.cliff@example.com  $8.35/mo  planner -> member; features used: tasks
+  LIC005-056  low    plimbo-tasks/planner pat.fern@example.com  $8.35/mo  planner -> member; features used: tasks
+  LIC005-057  low    plimbo-tasks/planner quinn.brook@example.com  $8.35/mo  planner -> member; features used: tasks
+  LIC005-058  low    plimbo-tasks/planner xan.fern@example.com  $8.35/mo  planner -> member; features used: tasks
+  LIC005-059  low    trundlo-draw/designer cal.iris@example.com  $20.40/mo  designer -> viewer; features used: comment
+  LIC005-060  low    trundlo-draw/designer cal.larch@example.com  $20.40/mo  designer -> viewer; features used: comment
+  LIC005-061  low    trundlo-draw/designer kai.elm@example.com  $20.40/mo  designer -> viewer; features used: comment
+  LIC005-062  low    trundlo-draw/designer oz.field@example.com  $20.40/mo  designer -> viewer; features used: comment
+  LIC005-063  low    trundlo-draw/designer uma.vale@example.com  $20.40/mo  designer -> viewer; features used: comment
+  LIC005-064  low    trundlo-draw/designer wes.marsh@example.com  $20.40/mo  designer -> viewer; features used: comment
+  LIC005-065  low    trundlo-draw/designer zed.dune@example.com  $20.40/mo  designer -> viewer; features used: comment
+  LIC005-066  low    trundlo-draw/designer zed.pine@example.com  $20.40/mo  designer -> viewer; features used: comment
+  LIC005-067  low    yabbit-expenses/approver gus.field@example.com  $10.25/mo  approver -> submitter; features used: none counted
+  LIC005-068  low    yabbit-expenses/approver yara.quarry@example.com  $10.25/mo  approver -> submitter; features used: none counted
+  LIC005-069  low    zorblax-chat/pro alex.dale@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-070  low    zorblax-chat/pro alex.fern@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-071  low    zorblax-chat/pro ari.dale@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-072  low    zorblax-chat/pro ari.elm@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-073  low    zorblax-chat/pro bea.field@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-074  low    zorblax-chat/pro bea.pine@example.com  $5.80/mo  pro -> basic; features used: message
+  LIC005-075  low    zorblax-chat/pro bo.iris@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-076  low    zorblax-chat/pro cy.birch@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-077  low    zorblax-chat/pro cy.moss@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-078  low    zorblax-chat/pro eli.dune@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-079  low    zorblax-chat/pro eli.heath@example.com  $5.80/mo  pro -> basic; features used: channels
+  LIC005-080  low    zorblax-chat/pro eli.oak@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-081  low    zorblax-chat/pro fay.north@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-082  low    zorblax-chat/pro jo.dune@example.com  $5.80/mo  pro -> basic; features used: message
+  LIC005-083  low    zorblax-chat/pro jo.vale@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-084  low    zorblax-chat/pro nia.fern@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-085  low    zorblax-chat/pro oz.reed@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-086  low    zorblax-chat/pro pat.juniper@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-087  low    zorblax-chat/pro quinn.birch@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-088  low    zorblax-chat/pro rae.marsh@example.com  $5.80/mo  pro -> basic; features used: channels
+  LIC005-089  low    zorblax-chat/pro sam.oak@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-090  low    zorblax-chat/pro val.glen@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-091  low    zorblax-chat/pro wes.cliff@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-092  low    zorblax-chat/pro xan.ash@example.com  $5.80/mo  pro -> basic; features used: message
+  LIC005-093  low    zorblax-chat/pro xan.fern@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC005-094  low    zorblax-chat/pro xan.oak@example.com  $5.80/mo  pro -> basic; features used: channels, message
+  LIC006-001  medium flumox-docs+snorvik-notes  $437.84/mo  35 user(s) hold seats in more than one docs tool (flumox-docs, snorvik-notes); keep the cheaper seat
+  LIC006-002  medium mibblet-meet+vorpix-video  $143.66/mo  11 user(s) hold seats in more than one video tool (mibblet-meet, vorpix-video); keep the cheaper seat
+  LIC006-003  medium plimbo-tasks+wexabble-boards  $236.50/mo  20 user(s) hold seats in more than one tasks tool (plimbo-tasks, wexabble-boards); keep the cheaper seat
+  LIC006-004  medium quindle-talk+zorblax-chat  $421.50/mo  44 user(s) hold seats in more than one chat tool (quindle-talk, zorblax-chat); keep the cheaper seat
+  LIC007-001  high   zorblax-chat  -  notice deadline 2026-11-16 passed 15 day(s) ago; renews 2027-01-15 automatically ($27,513.60/yr)
+  LIC008-001  medium flumox-docs  -  auto-renews 2027-02-28; give notice by 2027-01-14 (44 day(s) left, $40,140.00/yr)
+  LIC008-002  high   kazzoo-crm  -  auto-renews 2027-03-15; give notice by 2026-12-15 (14 day(s) left, $34,902.60/yr)
+  LIC008-003  medium plimbo-tasks  -  auto-renews 2027-01-31; give notice by 2027-01-01 (31 day(s) left, $13,889.40/yr)
+  LIC008-004  high   quindle-talk  -  auto-renews 2027-01-01; give notice by 2026-12-02 (1 day(s) left, $6,930.00/yr)
+  LIC008-005  medium vorpix-video  -  auto-renews 2027-01-01; give notice by 2027-01-01 (31 day(s) left, $4,231.44/yr)
+  LIC009-001  high   flumox-docs/reader contractor.09@example.com  $4.00/mo  no HR record for this account; confirm owner before removing
+  LIC009-002  high   flumox-docs/reader intern.2025@example.com  $4.00/mo  no HR record for this account; confirm owner before removing
+  LIC009-003  high   flumox-docs/reader temp.events@example.com  $4.00/mo  no HR record for this account; confirm owner before removing
+  LIC009-004  high   plimbo-tasks/member temp.events@example.com  $7.65/mo  no HR record for this account; confirm owner before removing
+  LIC009-005  high   zorblax-chat/basic contractor.09@example.com  $5.70/mo  no HR record for this account; confirm owner before removing
+  LIC009-006  high   zorblax-chat/basic intern.2025@example.com  $5.70/mo  no HR record for this account; confirm owner before removing
+  LIC009-007  high   zorblax-chat/basic svc-build@example.com  $5.70/mo  no HR record for this account; confirm owner before removing
+  LIC009-008  high   zorblax-chat/basic svc-reports@example.com  $5.70/mo  no HR record for this account; confirm owner before removing
+  LIC009-009  high   zorblax-chat/basic temp.events@example.com  $5.70/mo  no HR record for this account; confirm owner before removing
+
+Savings are estimates. Contract terms decide what can be reduced and when.

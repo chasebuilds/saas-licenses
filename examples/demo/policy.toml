@@ -1,0 +1,22 @@
+# Policy for the Example Co (fictional) demo.
+org_name = "Example Co (fictional)"
+as_of = 2026-12-01            # omit to use today's date
+
+[seats]
+inactive_days = 90            # last activity this many days ago or more = inactive
+buffer_pct = 10               # keep ceil(purchased x 10%) spare seats per contract
+
+[savings]
+annual_true_down = false      # annual contracts: savings start at renewal unless true-down
+
+[renewals]
+lookahead_days = 90           # flag auto-renewals whose notice deadline is this close
+urgent_days = 14              # deadline this close = high severity
+horizon_days = 365            # renewal calendar window
+
+[downgrade]
+# Features that never justify a higher tier on their own.
+ignore_features = ["login", "view"]
+
+[downgrade.ignore_by_app]
+"kazzoo-crm" = ["export"]

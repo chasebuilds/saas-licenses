@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+# RFC 5545 requires CRLF line endings; keep calendar files byte-exact.
+*.ics -text

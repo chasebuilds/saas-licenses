@@ -1,0 +1,211 @@
+# Apps catalog for Example Co (fictional). Every name and price is invented.
+# price = list price per seat per month (annual plans are billed 12 x price).
+
+[[app]]
+id = "zorblax-chat"
+name = "Zorblax Chat"
+vendor = "Zorblax Labs (fictional)"
+category = "chat"
+billing_cycle = "annual"
+renewal_date = 2027-01-15
+notice_days = 60
+
+[[app.tiers]]
+name = "basic"
+price = "6.00"
+features = ["login", "message", "channels"]
+
+[[app.tiers]]
+name = "pro"
+price = "11.50"
+features = ["login", "message", "channels", "huddles", "guests"]
+
+[[app]]
+id = "quindle-talk"
+name = "Quindle Talk"
+vendor = "Quindle Labs (fictional)"
+category = "chat"
+billing_cycle = "monthly"
+renewal_date = 2027-01-01
+notice_days = 30
+
+[[app.tiers]]
+name = "standard"
+price = "8.25"
+features = ["login", "message", "channels", "huddles"]
+
+[[app]]
+id = "flumox-docs"
+name = "Flumox Docs"
+vendor = "Flumox Labs (fictional)"
+category = "docs"
+billing_cycle = "annual"
+renewal_date = 2027-02-28
+notice_days = 45
+
+[[app.tiers]]
+name = "reader"
+price = "4.00"
+features = ["login", "view", "comment"]
+
+[[app.tiers]]
+name = "editor"
+price = "12.00"
+features = ["login", "view", "comment", "edit", "share"]
+
+[[app.tiers]]
+name = "admin"
+price = "19.00"
+features = ["login", "view", "comment", "edit", "share", "audit"]
+
+[[app]]
+id = "snorvik-notes"
+name = "Snorvik Notes"
+vendor = "Snorvik Labs (fictional)"
+category = "docs"
+billing_cycle = "annual"
+renewal_date = 2027-06-30
+notice_days = 30
+
+[[app.tiers]]
+name = "team"
+price = "7.50"
+features = ["login", "view", "comment", "edit"]
+
+[[app]]
+id = "plimbo-tasks"
+name = "Plimbo Tasks"
+vendor = "Plimbo Labs (fictional)"
+category = "tasks"
+billing_cycle = "annual"
+renewal_date = 2027-01-31
+notice_days = 30
+
+[[app.tiers]]
+name = "member"
+price = "9.00"
+features = ["login", "view", "tasks"]
+
+[[app.tiers]]
+name = "planner"
+price = "16.00"
+features = ["login", "view", "tasks", "timelines", "reports"]
+
+[[app]]
+id = "wexabble-boards"
+name = "Wexabble Boards"
+vendor = "Wexabble Labs (fictional)"
+category = "tasks"
+billing_cycle = "monthly"
+renewal_date = 2027-01-01
+notice_days = 0
+
+[[app.tiers]]
+name = "board"
+price = "5.50"
+features = ["login", "view", "tasks"]
+
+[[app]]
+id = "trundlo-draw"
+name = "Trundlo Draw"
+vendor = "Trundlo Labs (fictional)"
+category = "design"
+billing_cycle = "annual"
+renewal_date = 2027-09-30
+notice_days = 60
+
+[[app.tiers]]
+name = "viewer"
+price = "0.00"
+features = ["login", "view", "comment"]
+
+[[app.tiers]]
+name = "designer"
+price = "24.00"
+features = ["login", "view", "comment", "draw", "prototype"]
+
+[[app]]
+id = "kazzoo-crm"
+name = "Kazzoo CRM"
+vendor = "Kazzoo Labs (fictional)"
+category = "crm"
+billing_cycle = "annual"
+renewal_date = 2027-03-15
+notice_days = 90
+
+[[app.tiers]]
+name = "seller"
+price = "35.00"
+features = ["login", "view", "deals", "contacts"]
+
+[[app.tiers]]
+name = "manager"
+price = "62.00"
+features = ["login", "view", "deals", "contacts", "forecasts", "export"]
+
+[[app]]
+id = "mibblet-meet"
+name = "Mibblet Meet"
+vendor = "Mibblet Labs (fictional)"
+category = "video"
+billing_cycle = "annual"
+renewal_date = 2027-04-30
+notice_days = 30
+
+[[app.tiers]]
+name = "host"
+price = "10.00"
+features = ["login", "meet", "record"]
+
+[[app]]
+id = "vorpix-video"
+name = "Vorpix Video"
+vendor = "Vorpix Labs (fictional)"
+category = "video"
+billing_cycle = "monthly"
+renewal_date = 2027-01-01
+notice_days = 0
+
+[[app.tiers]]
+name = "host"
+price = "13.75"
+features = ["login", "meet", "record", "webinar"]
+
+[[app]]
+id = "glunko-people"
+name = "Glunko People"
+vendor = "Glunko Labs (fictional)"
+category = "hr"
+billing_cycle = "annual"
+renewal_date = 2027-08-31
+notice_days = 60
+
+[[app.tiers]]
+name = "employee"
+price = "3.00"
+features = ["login", "view", "requests"]
+
+[[app.tiers]]
+name = "hr-admin"
+price = "21.00"
+features = ["login", "view", "requests", "payroll", "reports"]
+
+[[app]]
+id = "yabbit-expenses"
+name = "Yabbit Expenses"
+vendor = "Yabbit Labs (fictional)"
+category = "finance"
+billing_cycle = "annual"
+renewal_date = 2027-05-31
+notice_days = 30
+true_down = true
+
+[[app.tiers]]
+name = "submitter"
+price = "5.00"
+features = ["login", "submit"]
+
+[[app.tiers]]
+name = "approver"
+price = "14.50"
+features = ["login", "submit", "approve", "reports"]
